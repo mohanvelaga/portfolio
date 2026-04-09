@@ -1,4 +1,4 @@
-const BASE_URL = import.meta.env.VITE_API_URL || "http://localhost:8000"
+const BASE_URL = import.meta.env.VITE_API_URL
 
 export const sendContact = async (data) => {
   const res = await fetch(`${BASE_URL}/api/contact`, {
@@ -9,9 +9,11 @@ export const sendContact = async (data) => {
     body: JSON.stringify(data),
   })
 
+  const result = await res.json()
+
   if (!res.ok) {
-    throw new Error("Failed to send message")
+    throw new Error(result.error || "Something went wrong")
   }
 
-  return res.json()
+  return result
 }
