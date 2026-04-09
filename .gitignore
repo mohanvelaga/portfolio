@@ -1,0 +1,39 @@
+# 🔐 Environment variables
+.env
+.env.local
+.env.*.local
+
+# 📦 Node modules
+node_modules/
+
+# 🏗 Build files
+dist/
+build/
+
+# 🧪 Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# 🖥 OS files
+.DS_Store
+Thumbs.db
+
+# 🧠 IDE / Editor
+.vscode/
+.idea/
+
+# 📦 Package lock (optional - keep if needed)
+# package-lock.json
+
+# 🚀 Vercel
+.vercel/
+
+# 🧪 Coverage
+coverage/
+
+# 🔑 Secrets
+*.pem
+*.key

@@ -1,0 +1,60 @@
+.section {
+  background: var(--bg2);
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1.25rem;
+  margin-top: 3rem;
+}
+
+.card {
+  border-radius: 16px;
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255,255,255,0.08);
+  backdrop-filter: blur(10px);
+  transition: 0.3s ease;
+  border-radius: 12px;
+  padding: 1.5rem;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+  border-color: #8e3eef;
+  box-shadow: 0 10px 40px rgba(142, 62, 239, 0.25);
+}
+
+.icon {
+  font-size: 1.3rem; margin-bottom: 0.75rem;
+  color: #8e3eef;
+  transition: 0.3s ease;
+}
+
+.card:hover .icon {
+  transform: scale(1.2);
+  color: #22c55e;
+}
+.label {
+  font-family: 'Syne', sans-serif;
+  font-size: 0.85rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin-bottom: 0.75rem;
+}
+
+.tags { display: flex; flex-wrap: wrap; gap: 0.4rem; }
+
+
+.tag {
+  display: inline-block;
+  padding: 4px 8px;
+  margin: 4px;
+  border-radius: 8px;
+  background: rgba(99, 102, 241, 0.1);
+  font-size: 12px;
+}
