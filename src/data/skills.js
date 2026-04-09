@@ -45,7 +45,7 @@ export const skills = [
       "Express.js",
       "REST APIs",
       "JWT Auth",
-      "Django REST"
+      "WebSockets"
     ]
   },
   {
